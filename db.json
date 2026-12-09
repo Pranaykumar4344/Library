@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Pranay Kumar",
+      "memberId": "LIB-1001",
+      "email": "pranay@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Anita Rao",
+      "memberId": "LIB-1002",
+      "email": "anita@example.com"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Introduction to Algorithms",
+      "author": "Cormen, Leiserson, Rivest, Stein",
+      "category": "Computer Science",
+      "total": 3,
+      "available": 2
+    },
+    {
+      "id": 2,
+      "title": "Microelectronic Circuits",
+      "author": "Sedra & Smith",
+      "category": "Electronics",
+      "total": 2,
+      "available": 2
+    },
+    {
+      "id": 3,
+      "title": "Digital Design",
+      "author": "M. Morris Mano",
+      "category": "Electronics",
+      "total": 4,
+      "available": 4
+    },
+    {
+      "id": 4,
+      "title": "Operating System Concepts",
+      "author": "Silberschatz, Galvin, Gagne",
+      "category": "Computer Science",
+      "total": 2,
+      "available": 2
+    },
+    {
+      "id": 5,
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "category": "Biography",
+      "total": 3,
+      "available": 3
+    },
+    {
+      "id": 6,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Software",
+      "total": 2,
+      "available": 2
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "userId": 1,
+      "bookId": 4,
+      "issueDate": "2026-11-10",
+      "dueDate": "2026-11-24",
+      "returnDate": "2026-12-09",
+      "fine": 30
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "bookId": 3,
+      "issueDate": "2026-10-01",
+      "dueDate": "2026-10-15",
+      "returnDate": "2026-10-14",
+      "fine": 0
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "bookId": 1,
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-15",
+      "returnDate": null,
+      "fine": 0
+    },
+    {
+      "userId": 1,
+      "bookId": 1,
+      "issueDate": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "returnDate": "2026-12-09",
+      "fine": 0,
+      "id": 4
+    }
+  ]
+}
